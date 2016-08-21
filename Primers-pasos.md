@@ -27,5 +27,5 @@ Els usuaris no administradors han de tenir un usuari associat. Es creen a **Curs
 - *Nom d'usuari*: El nom d'usuari de l'alumne. No es pot canviar desprès. Per defecte, és `<inicial del nom>.<cognoms en minúscules i sense espais>`.
 - *Codi*: Un codi de sis dígits que s'utilitzarà al registre de l'usuari. Si es deixa en blanc, es generarà un automàticament. Es pot veure a la pàgina **Usuaris**.
 
-# Registrar-se com a usuari
+## Registrar-se com a usuari
 Quan s'ha creat l'usuari, aquest ha de registrar-se (hi ha un enllaç a la pàgina d'entrada, has de sortir si ja has entrat com administrador) amb el nom d'usuari i el codi, i haurà d'entrar una contrasenya.
